@@ -1,0 +1,11 @@
+# Build output
+build/
+dist/
+out/
+.vs/
+CMakeUserPresets.json
+
+# What the patcher writes next to its executable
+Patched/
+Config.ini
+Patcher.log
